@@ -1,0 +1,13 @@
+nohup: ignoring input
+[2026-05-19 10:53:26 +0700] [904835] [INFO] Starting gunicorn 25.3.0
+[2026-05-19 10:53:26 +0700] [904835] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-05-19 10:53:26 +0700] [904835] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-05-19 10:53:27 +0700] [904835] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-05-19 10:53:27 +0700] [904835] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-05-19 10:53:28 +0700] [904835] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-05-19 10:53:28 +0700] [904835] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-05-19 10:53:29 +0700] [904835] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-05-19 10:53:29 +0700] [904835] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-05-19 10:53:30 +0700] [904835] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-05-19 10:53:30 +0700] [904835] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-05-19 10:53:31 +0700] [904835] [ERROR] Can't connect to ('0.0.0.0', 8000)

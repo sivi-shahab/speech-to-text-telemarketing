@@ -1,0 +1,198 @@
+warning: `VIRTUAL_ENV=/home/sys-adm/speech_to_text/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started parent process [3334768]
+INFO:     Started server process [3334799]
+INFO:     Waiting for application startup.
+INFO:model.speech_stt:[2025-11-12 17:33:01.859] Starting model initialization: large-v3
+INFO:     Started server process [3334801]
+INFO:     Waiting for application startup.
+INFO:model.speech_stt:[2025-11-12 17:33:01.872] Starting model initialization: large-v3
+INFO:     Started server process [3334800]
+INFO:     Waiting for application startup.
+INFO:model.speech_stt:[2025-11-12 17:33:01.898] Starting model initialization: large-v3
+INFO:model.speech_stt:[2025-11-12 17:33:06.710] Whisper model loaded on GPU (Duration: 4.851s)
+INFO:model.speech_stt:[2025-11-12 17:33:06.711] Batching pipeline initialized (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:33:06.711] Model initialization completed successfully (GPU) (Duration: 4.852s)
+INFO:     Application startup complete.
+INFO:model.speech_stt:[2025-11-12 17:33:06.764] Whisper model loaded on GPU (Duration: 4.892s)
+INFO:model.speech_stt:[2025-11-12 17:33:06.764] Batching pipeline initialized (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:33:06.764] Model initialization completed successfully (GPU) (Duration: 4.892s)
+INFO:     Application startup complete.
+INFO:model.speech_stt:[2025-11-12 17:33:06.769] Whisper model loaded on GPU (Duration: 4.870s)
+INFO:model.speech_stt:[2025-11-12 17:33:06.769] Batching pipeline initialized (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:33:06.769] Model initialization completed successfully (GPU) (Duration: 4.871s)
+INFO:     Application startup complete.
+INFO:routes.speech_routes:[2025-11-12 17:35:03.969]  ===== STT save request received for file: 010102CVkw_a.wav =====
+INFO:routes.speech_routes:[2025-11-12 17:35:03.969]  Webhook URL: http://localhost:8000/speech/webhook/callback
+INFO:routes.speech_routes:[2025-11-12 17:35:03.969]  Original path: /data/recording/010102CVkw_a.wav
+INFO:routes.speech_routes:[2025-11-12 17:35:03.969]  Generated job ID: c3966c6d-e0c5-4a38-94ca-739328fd2bdb (Duration: 0.000s)
+INFO:routes.speech_routes:[2025-11-12 17:35:03.969] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Job tracking entry created
+INFO:routes.speech_routes:[2025-11-12 17:35:03.969] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Saving uploaded file to temporary location...
+INFO:routes.speech_routes:[2025-11-12 17:35:04.129] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Audio file saved to: /tmp/upload_v40cyz0w.wav (Duration: 0.160s)
+INFO:routes.speech_routes:[2025-11-12 17:35:04.129] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Target API URL: http://localhost:8010/upload-pdf/010102CVkw_a
+INFO:routes.speech_routes:[2025-11-12 17:35:04.129] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Scheduling background task...
+INFO:routes.speech_routes:[2025-11-12 17:35:04.129] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Background task scheduled successfully (Duration: 0.000s)
+INFO:routes.speech_routes:[2025-11-12 17:35:04.130] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] ===== Request accepted - Job queued ===== (Duration: 0.161s)
+INFO:     127.0.0.1:60978 - "POST /api/v1/speech/stt/save HTTP/1.1" 200 OK
+INFO:routes.speech_routes:[2025-11-12 17:35:04.174] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] ===== Background processing started for file: 010102CVkw_a.wav =====
+INFO:routes.speech_routes:[2025-11-12 17:35:04.174] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Job status updated to PROCESSING
+INFO:routes.speech_routes:[2025-11-12 17:35:04.175] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Loading audio file from temp storage...
+INFO:routes.speech_routes:[2025-11-12 17:35:04.242] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Audio file loaded (Duration: 0.068s)
+INFO:routes.speech_routes:[2025-11-12 17:35:04.242] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Starting STT transcription...
+INFO:model.speech_stt:[2025-11-12 17:35:04.242] ===== Starting audio processing: 010102CVkw_a.wav =====
+INFO:model.speech_stt:[2025-11-12 17:35:04.242] Validating audio file: 010102CVkw_a.wav
+INFO:model.speech_stt:[2025-11-12 17:35:04.242] File validation passed (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:35:04.243] Checking file size...
+INFO:model.speech_stt:[2025-11-12 17:35:04.243] File size validated: 73766KB (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:35:04.243] Validation completed - Size: 73766KB (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:35:04.243] Saving file to temporary location...
+INFO:model.speech_stt:[2025-11-12 17:35:04.374] File saved to: /tmp/speech_sfos20jx.wav (Duration: 0.132s)
+INFO:model.speech_stt:[2025-11-12 17:35:04.375] Starting transcription process (language: id)
+INFO:model.speech_stt:[2025-11-12 17:35:04.375] Calling Whisper transcribe...
+INFO:faster_whisper:Processing audio with duration 39:20.540
+INFO:faster_whisper:VAD filter removed 00:24.860 of audio
+INFO:model.speech_stt:[2025-11-12 17:35:18.565] Whisper transcribe completed (Duration: 14.191s)
+INFO:model.speech_stt:[2025-11-12 17:35:18.566] Processing segments...
+INFO:routes.speech_routes:[2025-11-12 17:35:33.712]  ===== STT save request received for file: 010116ynOx_a.wav =====
+INFO:routes.speech_routes:[2025-11-12 17:35:33.713]  Webhook URL: http://localhost:8000/speech/webhook/callback
+INFO:routes.speech_routes:[2025-11-12 17:35:33.713]  Original path: /data/recording/010116ynOx_a.wav
+INFO:routes.speech_routes:[2025-11-12 17:35:33.713]  Generated job ID: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160 (Duration: 0.000s)
+INFO:routes.speech_routes:[2025-11-12 17:35:33.713] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Job tracking entry created
+INFO:routes.speech_routes:[2025-11-12 17:35:33.713] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Saving uploaded file to temporary location...
+INFO:routes.speech_routes:[2025-11-12 17:35:33.813] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Audio file saved to: /tmp/upload_kabyiwoc.wav (Duration: 0.100s)
+INFO:routes.speech_routes:[2025-11-12 17:35:33.813] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Target API URL: http://localhost:8010/upload-pdf/010116ynOx_a
+INFO:routes.speech_routes:[2025-11-12 17:35:33.813] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Scheduling background task...
+INFO:routes.speech_routes:[2025-11-12 17:35:33.814] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Background task scheduled successfully (Duration: 0.000s)
+INFO:routes.speech_routes:[2025-11-12 17:35:33.814] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] ===== Request accepted - Job queued ===== (Duration: 0.101s)
+INFO:     127.0.0.1:41204 - "POST /api/v1/speech/stt/save HTTP/1.1" 200 OK
+INFO:routes.speech_routes:[2025-11-12 17:35:33.832] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] ===== Background processing started for file: 010116ynOx_a.wav =====
+INFO:routes.speech_routes:[2025-11-12 17:35:33.832] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Job status updated to PROCESSING
+INFO:routes.speech_routes:[2025-11-12 17:35:33.832] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Loading audio file from temp storage...
+INFO:routes.speech_routes:[2025-11-12 17:35:33.873] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Audio file loaded (Duration: 0.041s)
+INFO:routes.speech_routes:[2025-11-12 17:35:33.873] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Starting STT transcription...
+INFO:model.speech_stt:[2025-11-12 17:35:33.873] ===== Starting audio processing: 010116ynOx_a.wav =====
+INFO:model.speech_stt:[2025-11-12 17:35:33.873] Validating audio file: 010116ynOx_a.wav
+INFO:model.speech_stt:[2025-11-12 17:35:33.873] File validation passed (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:35:33.874] Checking file size...
+INFO:model.speech_stt:[2025-11-12 17:35:33.874] File size validated: 45934KB (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:35:33.874] Validation completed - Size: 45934KB (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:35:33.874] Saving file to temporary location...
+INFO:model.speech_stt:[2025-11-12 17:35:33.953] File saved to: /tmp/speech_3g2zn2p7.wav (Duration: 0.080s)
+INFO:model.speech_stt:[2025-11-12 17:35:33.954] Starting transcription process (language: id)
+INFO:model.speech_stt:[2025-11-12 17:35:33.955] Calling Whisper transcribe...
+INFO:faster_whisper:Processing audio with duration 24:29.900
+INFO:faster_whisper:VAD filter removed 03:36.496 of audio
+INFO:model.speech_stt:[2025-11-12 17:35:43.446] Whisper transcribe completed (Duration: 9.492s)
+INFO:model.speech_stt:[2025-11-12 17:35:43.447] Processing segments...
+INFO:routes.speech_routes:[2025-11-12 17:36:43.814]  ===== STT save request received for file: 010104Sy8a_a.wav =====
+INFO:routes.speech_routes:[2025-11-12 17:36:43.814]  Webhook URL: http://localhost:8000/speech/webhook/callback
+INFO:routes.speech_routes:[2025-11-12 17:36:43.814]  Original path: /data/recording/010104Sy8a_a.wav
+INFO:routes.speech_routes:[2025-11-12 17:36:43.814]  Generated job ID: cd98714a-9e66-4084-9f95-312230082004 (Duration: 0.000s)
+INFO:routes.speech_routes:[2025-11-12 17:36:43.814] [Job: cd98714a-9e66-4084-9f95-312230082004] Job tracking entry created
+INFO:routes.speech_routes:[2025-11-12 17:36:43.815] [Job: cd98714a-9e66-4084-9f95-312230082004] Saving uploaded file to temporary location...
+INFO:routes.speech_routes:[2025-11-12 17:36:43.902] [Job: cd98714a-9e66-4084-9f95-312230082004] Audio file saved to: /tmp/upload_n9ayirv4.wav (Duration: 0.088s)
+INFO:routes.speech_routes:[2025-11-12 17:36:43.903] [Job: cd98714a-9e66-4084-9f95-312230082004] Target API URL: http://localhost:8010/upload-pdf/010104Sy8a_a
+INFO:routes.speech_routes:[2025-11-12 17:36:43.903] [Job: cd98714a-9e66-4084-9f95-312230082004] Scheduling background task...
+INFO:routes.speech_routes:[2025-11-12 17:36:43.903] [Job: cd98714a-9e66-4084-9f95-312230082004] Background task scheduled successfully (Duration: 0.000s)
+INFO:routes.speech_routes:[2025-11-12 17:36:43.903] [Job: cd98714a-9e66-4084-9f95-312230082004] ===== Request accepted - Job queued ===== (Duration: 0.089s)
+INFO:     127.0.0.1:41514 - "POST /api/v1/speech/stt/save HTTP/1.1" 200 OK
+INFO:routes.speech_routes:[2025-11-12 17:36:43.934] [Job: cd98714a-9e66-4084-9f95-312230082004] ===== Background processing started for file: 010104Sy8a_a.wav =====
+INFO:routes.speech_routes:[2025-11-12 17:36:43.935] [Job: cd98714a-9e66-4084-9f95-312230082004] Job status updated to PROCESSING
+INFO:routes.speech_routes:[2025-11-12 17:36:43.935] [Job: cd98714a-9e66-4084-9f95-312230082004] Loading audio file from temp storage...
+INFO:routes.speech_routes:[2025-11-12 17:36:43.985] [Job: cd98714a-9e66-4084-9f95-312230082004] Audio file loaded (Duration: 0.050s)
+INFO:routes.speech_routes:[2025-11-12 17:36:43.985] [Job: cd98714a-9e66-4084-9f95-312230082004] Starting STT transcription...
+INFO:model.speech_stt:[2025-11-12 17:36:43.985] ===== Starting audio processing: 010104Sy8a_a.wav =====
+INFO:model.speech_stt:[2025-11-12 17:36:43.986] Validating audio file: 010104Sy8a_a.wav
+INFO:model.speech_stt:[2025-11-12 17:36:43.986] File validation passed (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:36:43.986] Checking file size...
+INFO:model.speech_stt:[2025-11-12 17:36:43.986] File size validated: 36059KB (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:36:43.986] Validation completed - Size: 36059KB (Duration: 0.000s)
+INFO:model.speech_stt:[2025-11-12 17:36:43.986] Saving file to temporary location...
+INFO:model.speech_stt:[2025-11-12 17:36:44.051] File saved to: /tmp/speech_j3pafv9b.wav (Duration: 0.066s)
+INFO:model.speech_stt:[2025-11-12 17:36:44.052] Starting transcription process (language: id)
+INFO:model.speech_stt:[2025-11-12 17:36:44.052] Calling Whisper transcribe...
+INFO:faster_whisper:Processing audio with duration 19:13.900
+INFO:faster_whisper:VAD filter removed 00:41.148 of audio
+INFO:model.speech_stt:[2025-11-12 17:36:51.337] Whisper transcribe completed (Duration: 7.285s)
+INFO:model.speech_stt:[2025-11-12 17:36:51.337] Processing segments...
+INFO:model.speech_stt:[2025-11-12 17:47:52.253] Processed 52 segments (Duration: 728.806s)
+INFO:model.speech_stt:[2025-11-12 17:47:52.253] Transcription completed - Language: id, Confidence: 1.000, Segments: 52 (Duration: 738.298s)
+INFO:model.speech_stt:[2025-11-12 17:47:52.254] ===== Processing completed - Text length: 16742 chars, Confidence: 1.000 ===== (Duration: 738.380s)
+INFO:model.speech_stt:[2025-11-12 17:47:52.254] Cleaning up temp file: /tmp/speech_3g2zn2p7.wav
+INFO:model.speech_stt:[2025-11-12 17:47:52.272] Temp file deleted (Duration: 0.019s)
+INFO:routes.speech_routes:[2025-11-12 17:47:52.272] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Transcription completed - Text length: 16742 chars (Duration: 738.399s)
+INFO:routes.speech_routes:[2025-11-12 17:47:52.273] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Creating PDF document...
+INFO:routes.speech_routes:[2025-11-12 17:47:52.329] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] PDF created - Size: 14863 bytes (Duration: 0.056s)
+INFO:routes.speech_routes:[2025-11-12 17:47:52.329] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Saving PDF to temporary file...
+INFO:routes.speech_routes:[2025-11-12 17:47:52.330] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] PDF saved to: /tmp/transcription_4fg7i1nl.pdf (Duration: 0.001s)
+INFO:routes.speech_routes:[2025-11-12 17:47:52.330] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Sending PDF to external API: http://localhost:8010/upload-pdf/010116ynOx_a
+INFO:routes.speech_routes:[2025-11-12 17:47:52.549] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] API response received - Status: 200 (Duration: 0.219s)
+INFO:routes.speech_routes:API response body: {"status":true,"message":"File PDF berhasil diupload ke S3","ticket_id":"010116ynOx_a","filename":"010116ynOx_a.pdf","size":14863,"size_formatted":"14.51 KB","source_path":"/tmp/transcription_4fg7i1nl.pdf","download_url":"/api/download/010116ynOx_a","view_url":"/api/view/010116ynOx_a","presigned_url":"/api/presigned-url/010116ynOx_a","processed_at":"2025-11-12T17:47:52.424880+07:00"}
+INFO:routes.speech_routes:[2025-11-12 17:47:52.549] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Job status updated to COMPLETED
+INFO:routes.speech_routes:[2025-11-12 17:47:52.549] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Preparing webhook notification...
+INFO:routes.speech_routes:[2025-11-12 17:47:52.549] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Sending webhook to: http://localhost:8000/speech/webhook/callback
+INFO:webhook:[WEBHOOK] job=8c8cde60-8f08-4eac-ad13-b0c2de6bd160 status=completed original_path=/data/recording/010116ynOx_a.wav
+INFO:webhook:[WEBHOOK] Deleted source: /data/recording/010116ynOx_a.wav
+INFO:webhook:[WEBHOOK] Deleted marker: /data/recording/010116ynOx_a.wav.queued
+INFO:     127.0.0.1:41876 - "POST /speech/webhook/callback HTTP/1.1" 200 OK
+INFO:routes.speech_routes:[2025-11-12 17:47:52.562] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Webhook sent successfully - Status: 200 (Duration: 0.013s)
+INFO:routes.speech_routes:[2025-11-12 17:47:52.563] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Success webhook notification sent (Duration: 0.013s)
+INFO:routes.speech_routes:[2025-11-12 17:47:52.563] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] ===== Job completed successfully ===== (Duration: 738.731s)
+INFO:routes.speech_routes:[2025-11-12 17:47:52.563] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Cleaning up temporary files...
+INFO:routes.speech_routes:Removed audio temp file: /tmp/upload_kabyiwoc.wav
+WARNING:routes.speech_routes:Failed to remove PDF temp file: [Errno 2] No such file or directory: '/tmp/transcription_4fg7i1nl.pdf'
+INFO:routes.speech_routes:[2025-11-12 17:47:52.577] [Job: 8c8cde60-8f08-4eac-ad13-b0c2de6bd160] Cleanup completed (Duration: 0.015s)
+INFO:model.speech_stt:[2025-11-12 17:48:24.552] Processed 45 segments (Duration: 693.215s)
+INFO:model.speech_stt:[2025-11-12 17:48:24.552] Transcription completed - Language: id, Confidence: 1.000, Segments: 45 (Duration: 700.500s)
+INFO:model.speech_stt:[2025-11-12 17:48:24.552] ===== Processing completed - Text length: 18615 chars, Confidence: 1.000 ===== (Duration: 700.567s)
+INFO:model.speech_stt:[2025-11-12 17:48:24.553] Cleaning up temp file: /tmp/speech_j3pafv9b.wav
+INFO:model.speech_stt:[2025-11-12 17:48:24.574] Temp file deleted (Duration: 0.022s)
+INFO:routes.speech_routes:[2025-11-12 17:48:24.574] [Job: cd98714a-9e66-4084-9f95-312230082004] Transcription completed - Text length: 18615 chars (Duration: 700.589s)
+INFO:routes.speech_routes:[2025-11-12 17:48:24.574] [Job: cd98714a-9e66-4084-9f95-312230082004] Creating PDF document...
+INFO:routes.speech_routes:[2025-11-12 17:48:24.638] [Job: cd98714a-9e66-4084-9f95-312230082004] PDF created - Size: 15490 bytes (Duration: 0.064s)
+INFO:routes.speech_routes:[2025-11-12 17:48:24.638] [Job: cd98714a-9e66-4084-9f95-312230082004] Saving PDF to temporary file...
+INFO:routes.speech_routes:[2025-11-12 17:48:24.639] [Job: cd98714a-9e66-4084-9f95-312230082004] PDF saved to: /tmp/transcription_66rm54vf.pdf (Duration: 0.001s)
+INFO:routes.speech_routes:[2025-11-12 17:48:24.639] [Job: cd98714a-9e66-4084-9f95-312230082004] Sending PDF to external API: http://localhost:8010/upload-pdf/010104Sy8a_a
+INFO:routes.speech_routes:[2025-11-12 17:48:24.774] [Job: cd98714a-9e66-4084-9f95-312230082004] API response received - Status: 200 (Duration: 0.135s)
+INFO:routes.speech_routes:API response body: {"status":true,"message":"File PDF berhasil diupload ke S3","ticket_id":"010104Sy8a_a","filename":"010104Sy8a_a.pdf","size":15490,"size_formatted":"15.13 KB","source_path":"/tmp/transcription_66rm54vf.pdf","download_url":"/api/download/010104Sy8a_a","view_url":"/api/view/010104Sy8a_a","presigned_url":"/api/presigned-url/010104Sy8a_a","processed_at":"2025-11-12T17:48:24.733682+07:00"}
+INFO:routes.speech_routes:[2025-11-12 17:48:24.775] [Job: cd98714a-9e66-4084-9f95-312230082004] Job status updated to COMPLETED
+INFO:routes.speech_routes:[2025-11-12 17:48:24.775] [Job: cd98714a-9e66-4084-9f95-312230082004] Preparing webhook notification...
+INFO:routes.speech_routes:[2025-11-12 17:48:24.775] [Job: cd98714a-9e66-4084-9f95-312230082004] Sending webhook to: http://localhost:8000/speech/webhook/callback
+INFO:webhook:[WEBHOOK] job=cd98714a-9e66-4084-9f95-312230082004 status=completed original_path=/data/recording/010104Sy8a_a.wav
+INFO:webhook:[WEBHOOK] Deleted source: /data/recording/010104Sy8a_a.wav
+INFO:webhook:[WEBHOOK] Deleted marker: /data/recording/010104Sy8a_a.wav.queued
+INFO:     127.0.0.1:44054 - "POST /speech/webhook/callback HTTP/1.1" 200 OK
+INFO:routes.speech_routes:[2025-11-12 17:48:24.794] [Job: cd98714a-9e66-4084-9f95-312230082004] Webhook sent successfully - Status: 200 (Duration: 0.019s)
+INFO:routes.speech_routes:[2025-11-12 17:48:24.794] [Job: cd98714a-9e66-4084-9f95-312230082004] Success webhook notification sent (Duration: 0.019s)
+INFO:routes.speech_routes:[2025-11-12 17:48:24.794] [Job: cd98714a-9e66-4084-9f95-312230082004] ===== Job completed successfully ===== (Duration: 700.860s)
+INFO:routes.speech_routes:[2025-11-12 17:48:24.794] [Job: cd98714a-9e66-4084-9f95-312230082004] Cleaning up temporary files...
+INFO:routes.speech_routes:Removed audio temp file: /tmp/upload_n9ayirv4.wav
+WARNING:routes.speech_routes:Failed to remove PDF temp file: [Errno 2] No such file or directory: '/tmp/transcription_66rm54vf.pdf'
+INFO:routes.speech_routes:[2025-11-12 17:48:24.812] [Job: cd98714a-9e66-4084-9f95-312230082004] Cleanup completed (Duration: 0.018s)
+INFO:model.speech_stt:[2025-11-12 17:48:25.983] Processed 96 segments (Duration: 787.417s)
+INFO:model.speech_stt:[2025-11-12 17:48:25.983] Transcription completed - Language: id, Confidence: 1.000, Segments: 96 (Duration: 801.608s)
+INFO:model.speech_stt:[2025-11-12 17:48:25.983] ===== Processing completed - Text length: 36001 chars, Confidence: 1.000 ===== (Duration: 801.741s)
+INFO:model.speech_stt:[2025-11-12 17:48:25.983] Cleaning up temp file: /tmp/speech_sfos20jx.wav
+INFO:model.speech_stt:[2025-11-12 17:48:26.020] Temp file deleted (Duration: 0.037s)
+INFO:routes.speech_routes:[2025-11-12 17:48:26.020] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Transcription completed - Text length: 36001 chars (Duration: 801.778s)
+INFO:routes.speech_routes:[2025-11-12 17:48:26.020] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Creating PDF document...
+INFO:routes.speech_routes:[2025-11-12 17:48:26.159] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] PDF created - Size: 28368 bytes (Duration: 0.139s)
+INFO:routes.speech_routes:[2025-11-12 17:48:26.159] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Saving PDF to temporary file...
+INFO:routes.speech_routes:[2025-11-12 17:48:26.160] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] PDF saved to: /tmp/transcription_jp2g_2k6.pdf (Duration: 0.001s)
+INFO:routes.speech_routes:[2025-11-12 17:48:26.160] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Sending PDF to external API: http://localhost:8010/upload-pdf/010102CVkw_a
+INFO:routes.speech_routes:[2025-11-12 17:48:26.304] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] API response received - Status: 200 (Duration: 0.144s)
+INFO:routes.speech_routes:API response body: {"status":true,"message":"File PDF berhasil diupload ke S3","ticket_id":"010102CVkw_a","filename":"010102CVkw_a.pdf","size":28368,"size_formatted":"27.7 KB","source_path":"/tmp/transcription_jp2g_2k6.pdf","download_url":"/api/download/010102CVkw_a","view_url":"/api/view/010102CVkw_a","presigned_url":"/api/presigned-url/010102CVkw_a","processed_at":"2025-11-12T17:48:26.261110+07:00"}
+INFO:routes.speech_routes:[2025-11-12 17:48:26.304] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Job status updated to COMPLETED
+INFO:routes.speech_routes:[2025-11-12 17:48:26.304] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Preparing webhook notification...
+INFO:routes.speech_routes:[2025-11-12 17:48:26.305] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Sending webhook to: http://localhost:8000/speech/webhook/callback
+INFO:webhook:[WEBHOOK] job=c3966c6d-e0c5-4a38-94ca-739328fd2bdb status=completed original_path=/data/recording/010102CVkw_a.wav
+INFO:webhook:[WEBHOOK] Deleted source: /data/recording/010102CVkw_a.wav
+INFO:webhook:[WEBHOOK] Deleted marker: /data/recording/010102CVkw_a.wav.queued
+INFO:     127.0.0.1:44066 - "POST /speech/webhook/callback HTTP/1.1" 200 OK
+INFO:routes.speech_routes:[2025-11-12 17:48:26.339] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Webhook sent successfully - Status: 200 (Duration: 0.035s)
+INFO:routes.speech_routes:[2025-11-12 17:48:26.339] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Success webhook notification sent (Duration: 0.035s)
+INFO:routes.speech_routes:[2025-11-12 17:48:26.339] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] ===== Job completed successfully ===== (Duration: 802.165s)
+INFO:routes.speech_routes:[2025-11-12 17:48:26.339] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Cleaning up temporary files...
+INFO:routes.speech_routes:Removed audio temp file: /tmp/upload_v40cyz0w.wav
+WARNING:routes.speech_routes:Failed to remove PDF temp file: [Errno 2] No such file or directory: '/tmp/transcription_jp2g_2k6.pdf'
+INFO:routes.speech_routes:[2025-11-12 17:48:26.371] [Job: c3966c6d-e0c5-4a38-94ca-739328fd2bdb] Cleanup completed (Duration: 0.032s)
